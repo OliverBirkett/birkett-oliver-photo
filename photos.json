@@ -74,6 +74,10 @@
       "alt": "Motion-blurred blue-toned portrait in sunglasses \u2014 photographed by Oliver Birkett"
     },
     {
+      "file": "images/blue-visor-portrait.jpg",
+      "alt": "Close-up of a man adjusting reflective blue sunglasses, wearing a gold chain \u2014 photographed by Oliver Birkett"
+    },
+    {
       "file": "images/SHOTBY-BIRKETTOLIVER-000033150038.jpg",
       "alt": "Blurred figure on an Underground platform in green light \u2014 photographed by Oliver Birkett"
     },
@@ -267,6 +271,11 @@
       "file": "images/untitled-2.jpg",
       "alt": "Motion-blurred figure in a black jacket, blue tones \u2014 photographed by Oliver Birkett",
       "col": "R"
+    },
+    {
+      "file": "images/blue-visor-portrait.jpg",
+      "alt": "Close-up of a man adjusting reflective blue sunglasses, wearing a gold chain \u2014 photographed by Oliver Birkett",
+      "wide": true
     },
     {
       "file": "images/tunnel-arms-up.jpg",
