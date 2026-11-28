@@ -38,6 +38,10 @@
       "alt": "Man in an England shirt and red sunglasses looking down \u2014 photographed by Oliver Birkett"
     },
     {
+      "file": "images/stratford-story-1.jpg",
+      "alt": "BRKT editorial cover, blue-toned portrait in wraparound glasses and chain \u2014 by Oliver Birkett, shot in Stratford, London"
+    },
+    {
       "file": "images/SHOTBY-BIRKETTOLIVER-01247-3.jpg",
       "alt": "Bubblegum portrait inside a Tube carriage \u2014 photographed by Oliver Birkett"
     },
@@ -62,6 +66,10 @@
       "alt": "Man lying on railings reflected in a sunglasses lens \u2014 photographed by Oliver Birkett"
     },
     {
+      "file": "images/stratford-story-2.jpg",
+      "alt": "BRKT editorial spread, inverted blue double portrait with typography \u2014 by Oliver Birkett, shot in Stratford, London"
+    },
+    {
       "file": "images/dsc00021.jpg",
       "alt": "Woman in a denim jacket against metal railings \u2014 photographed by Oliver Birkett"
     },
@@ -74,10 +82,6 @@
       "alt": "Motion-blurred blue-toned portrait in sunglasses \u2014 photographed by Oliver Birkett"
     },
     {
-      "file": "images/blue-visor-portrait.jpg",
-      "alt": "Close-up of a man adjusting reflective blue sunglasses, wearing a gold chain \u2014 photographed by Oliver Birkett"
-    },
-    {
       "file": "images/SHOTBY-BIRKETTOLIVER-000033150038.jpg",
       "alt": "Blurred figure on an Underground platform in green light \u2014 photographed by Oliver Birkett"
     },
@@ -88,6 +92,10 @@
     {
       "file": "images/SHOTBY-BIRKETTOLIVER-02230.jpg",
       "alt": "Man in an England shirt holding a red flip phone in a car \u2014 photographed by Oliver Birkett"
+    },
+    {
+      "file": "images/stratford-story-3.jpg",
+      "alt": "BRKT editorial spread, faded blue portrait adjusting glasses on folded paper \u2014 by Oliver Birkett, shot in Stratford, London"
     },
     {
       "file": "images/SHOTBY-BIRKETTOLIVER-02233.jpg",
@@ -112,6 +120,10 @@
     {
       "file": "images/SHOTBY-BIRKETTOLIVER-02231.jpg",
       "alt": "Man in an England shirt on the phone in a field \u2014 photographed by Oliver Birkett"
+    },
+    {
+      "file": "images/stratford-story-4.jpg",
+      "alt": "BRKT editorial spread, blue hand and portrait with typographic layout \u2014 by Oliver Birkett, shot in Stratford, London"
     },
     {
       "file": "images/SHOTBY-BIRKETTOLIVER-00996-2.jpg",
@@ -146,6 +158,11 @@
       "file": "images/SHOTBY-BIRKETTOLIVER-01100.jpg",
       "alt": "Figure on a spiral staircase railing at night \u2014 photographed by Oliver Birkett",
       "col": "R"
+    },
+    {
+      "file": "images/stratford-story-1.jpg",
+      "alt": "BRKT editorial cover, blue-toned portrait in wraparound glasses and chain \u2014 by Oliver Birkett, shot in Stratford, London",
+      "col": "L"
     },
     {
       "file": "images/dsc09794.jpg",
@@ -188,6 +205,11 @@
       "col": "R"
     },
     {
+      "file": "images/stratford-story-2.jpg",
+      "alt": "BRKT editorial spread, inverted blue double portrait with typography \u2014 by Oliver Birkett, shot in Stratford, London",
+      "col": "R"
+    },
+    {
       "file": "images/tunnel-hair-spin-v2.jpg",
       "alt": "Woman flicking her hair in a green-lit underpass \u2014 photographed by Oliver Birkett",
       "col": "L"
@@ -221,6 +243,11 @@
       "file": "images/SHOTBY-BIRKETTOLIVER-000033150038.jpg",
       "alt": "Blurred figure on an Underground platform in green light \u2014 photographed by Oliver Birkett",
       "col": "R"
+    },
+    {
+      "file": "images/stratford-story-3.jpg",
+      "alt": "BRKT editorial spread, faded blue portrait adjusting glasses on folded paper \u2014 by Oliver Birkett, shot in Stratford, London",
+      "col": "L"
     },
     {
       "file": "images/6.jpg",
@@ -258,6 +285,11 @@
       "col": "L"
     },
     {
+      "file": "images/stratford-story-4.jpg",
+      "alt": "BRKT editorial spread, blue hand and portrait with typographic layout \u2014 by Oliver Birkett, shot in Stratford, London",
+      "col": "R"
+    },
+    {
       "file": "images/SHOTBY-BIRKETTOLIVER-02231.jpg",
       "alt": "Man in an England shirt on the phone in a field \u2014 photographed by Oliver Birkett",
       "col": "R"
@@ -271,11 +303,6 @@
       "file": "images/untitled-2.jpg",
       "alt": "Motion-blurred figure in a black jacket, blue tones \u2014 photographed by Oliver Birkett",
       "col": "R"
-    },
-    {
-      "file": "images/blue-visor-portrait.jpg",
-      "alt": "Close-up of a man adjusting reflective blue sunglasses, wearing a gold chain \u2014 photographed by Oliver Birkett",
-      "wide": true
     },
     {
       "file": "images/tunnel-arms-up.jpg",
