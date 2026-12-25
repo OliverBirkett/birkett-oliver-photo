@@ -6,11 +6,6 @@
       "ratio": 0.6665
     },
     {
-      "file": "images/SHOTBY-BIRKETTOLIVER-00891-3.jpg",
-      "alt": "Bubblegum portrait on a London Underground train — photographed by Oliver Birkett",
-      "ratio": 0.6665
-    },
-    {
       "file": "images/tunnel-hands-in-hair-v3.jpg",
       "alt": "Woman in wraparound sunglasses with hands in her hair in a green-lit underpass — photographed by Oliver Birkett",
       "ratio": 0.6665
@@ -24,6 +19,11 @@
       "file": "images/thermal-gold-portrait.jpg",
       "alt": "Thermal-effect portrait in a hooded jacket — photographed by Oliver Birkett",
       "ratio": 1.2163
+    },
+    {
+      "file": "images/SHOTBY-BIRKETTOLIVER-00891-3.jpg",
+      "alt": "Bubblegum portrait on a London Underground train — photographed by Oliver Birkett",
+      "ratio": 0.6665
     },
     {
       "file": "images/dsc09794.jpg",
@@ -47,14 +47,14 @@
       "ratio": 0.6621
     },
     {
-      "file": "images/stratford-story-1.jpg",
-      "alt": "BRKT editorial cover, blue-toned portrait in wraparound glasses and chain — by Oliver Birkett, shot in Stratford, London",
-      "ratio": 0.667
-    },
-    {
       "file": "images/SHOTBY-BIRKETTOLIVER-01247-3.jpg",
       "alt": "Bubblegum portrait inside a Tube carriage — photographed by Oliver Birkett",
       "ratio": 0.6665
+    },
+    {
+      "file": "images/stratford-story-1.jpg",
+      "alt": "BRKT editorial cover, blue-toned portrait in wraparound glasses and chain — by Oliver Birkett, shot in Stratford, London",
+      "ratio": 0.667
     },
     {
       "file": "images/katana-red-leather-1.jpg",

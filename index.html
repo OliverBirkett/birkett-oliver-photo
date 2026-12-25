@@ -86,10 +86,10 @@
     }
     .social-links a:hover { background: var(--white); color: var(--black); }
 
-    /* ── OPENING: white BRKT logo on black, fills the first screen ── */
+    /* ── OPENING: BRKT logo on black; on desktop the tops of the first photos peek in at the bottom ── */
     .cover {
-      height: 100vh;
-      height: 100svh;
+      height: calc(100vh - clamp(56px, 8vh, 90px));
+      height: calc(100svh - clamp(56px, 8vh, 90px));
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -99,22 +99,14 @@
       position: relative;
     }
     .cover-logo {
-      width: min(62vw, 620px);
+      display: block;
+      width: min(74vw, 840px);
       height: auto;
+      aspect-ratio: 1800 / 210;
+      mix-blend-mode: lighten;   /* video's black melts into the page black */
+      pointer-events: none;
     }
     .cover-text { display: flex; flex-direction: column; align-items: center; gap: .9rem; }
-    .scroll-cue {
-      position: absolute;
-      bottom: 1.6rem;
-      left: 50%;
-      width: 1px;
-      height: 34px;
-      background: var(--white);
-      opacity: .6;
-      transform-origin: top;
-      animation: cue 2.2s ease-in-out infinite;
-    }
-    @keyframes cue { 0%{transform:scaleY(0)} 50%{transform:scaleY(1)} 100%{transform:scaleY(1);opacity:0} }
 
     /* ── slim top bar: appears once the opening screen is scrolled past ── */
     .topbar {
@@ -155,8 +147,8 @@
 
     /* ── PHONE ── */
     @media (max-width: 700px) {
-      .cover { gap: 1.8rem; }
-      .cover-logo { width: 78vw; }
+      .cover { gap: 1.8rem; height: 100vh; height: 100svh; }
+      .cover-logo { width: 88vw; }
       .topbar { height: 46px; padding: 0 1rem; }
       .topbar-logo { height: 18px; }
       .topbar .social-links { gap: .4rem; }
@@ -168,16 +160,14 @@
 
   <!-- OPENING SCREEN -->
   <header class="cover" id="cover">
-    <img class="cover-logo" src="assets/brkt-logo-white.png" alt="BRKT — Oliver Birkett Photography" />
+    <video class="cover-logo" autoplay muted loop playsinline disablepictureinpicture preload="auto"
+           poster="assets/brkt-burn-blue-poster.jpg" role="img" aria-label="BRKT — Oliver Birkett Photography">
+      <source src="assets/brkt-burn-blue.webm" type="video/webm" />
+      <source src="assets/brkt-burn-blue.mp4" type="video/mp4" />
+    </video>
     <div class="cover-text">
       <h1 class="bio">Oliver Birkett is a photographer based in London.</h1>
-      <nav class="social-links">
-        <a href="https://instagram.com/_birkettoliver" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:contact@birkettoliver.com">Contact</a>
-        <a href="https://www.tiktok.com/@birkettoliver" target="_blank" rel="noopener">TikTok</a>
-      </nav>
     </div>
-    <span class="scroll-cue" aria-hidden="true"></span>
   </header>
 
   <!-- TOP BAR (after the opening screen) -->
