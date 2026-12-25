@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://birkettoliver.com/" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Oliver Birkett" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#111111" />
 
   <!-- link previews (WhatsApp, iMessage, Instagram, X) -->
   <meta property="og:type" content="website" />
@@ -44,7 +44,7 @@
   </script>
 
   <style>
-    :root { --black:#000; --white:#fff; --bar:52px; }
+    :root { --black:#111111; --white:#fff; --bar:52px; }   /* soft off-black, not pure black */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { background: var(--black); }
     body {
@@ -117,7 +117,7 @@
       align-items: center;
       justify-content: space-between;
       padding: 0 1.4rem;
-      background: rgba(0, 0, 0, .5);   /* 50% see-through black */
+      background: rgba(17, 17, 17, .5);   /* 50% see-through off-black */
       -webkit-backdrop-filter: blur(10px);   /* Safari / iPhone */
       backdrop-filter: blur(10px);           /* soft blur of the photos behind the bar */
       z-index: 10;
@@ -125,7 +125,7 @@
       transition: transform .35s ease;
     }
     .topbar.show { transform: none; }
-    .topbar-logo { height: 22px; width: auto; }
+    .topbar-logo { height: 20px; width: auto; }
 
     /* ── GALLERY: columns, no gaps; the photos in each column
           share out the few leftover pixels so every column ends exactly level ── */
@@ -143,14 +143,14 @@
       gap: .9rem;
       padding: 4rem 1.5rem 4.5rem;
     }
-    .footer-logo { width: 120px; height: auto; margin-bottom: .6rem; }
+    .footer-logo { width: 210px; height: auto; margin-bottom: .6rem; }
 
     /* ── PHONE ── */
     @media (max-width: 700px) {
       .cover { gap: 1.8rem; height: 100vh; height: 100svh; }
       .cover-logo { width: 88vw; }
       .topbar { height: 46px; padding: 0 1rem; }
-      .topbar-logo { height: 18px; }
+      .topbar-logo { height: 15px; }
       .topbar .social-links { gap: .4rem; }
       .topbar .social-links a { font-size: 8.5px; }
     }
@@ -161,9 +161,9 @@
   <!-- OPENING SCREEN -->
   <header class="cover" id="cover">
     <video class="cover-logo" autoplay muted loop playsinline disablepictureinpicture preload="auto"
-           poster="assets/brkt-burn-blue-poster.jpg" role="img" aria-label="BRKT — Oliver Birkett Photography">
-      <source src="assets/brkt-burn-blue.webm" type="video/webm" />
-      <source src="assets/brkt-burn-blue.mp4" type="video/mp4" />
+           poster="assets/brkt-burn-blue-poster.jpg?v=2" role="img" aria-label="BRKT — Oliver Birkett Photography">
+      <source src="assets/brkt-burn-blue.webm?v=2" type="video/webm" />
+      <source src="assets/brkt-burn-blue.mp4?v=2" type="video/mp4" />
     </video>
     <div class="cover-text">
       <h1 class="bio">Oliver Birkett is a photographer based in London.</h1>
@@ -172,7 +172,7 @@
 
   <!-- TOP BAR (after the opening screen) -->
   <div class="topbar" id="topbar">
-    <a href="#cover" aria-label="Back to top"><img class="topbar-logo" src="assets/brkt-logo-white.png" alt="BRKT" /></a>
+    <a href="#cover" aria-label="Back to top"><img class="topbar-logo" src="assets/brkt-logo-white-squished.png" alt="BRKT" /></a>
     <nav class="social-links">
       <a href="https://instagram.com/_birkettoliver" target="_blank" rel="noopener">Instagram</a>
       <a href="mailto:contact@birkettoliver.com">Contact</a>
@@ -185,7 +185,7 @@
 
   <!-- CLOSING -->
   <footer class="footer">
-    <img class="footer-logo" src="assets/brkt-logo-white.png" alt="BRKT" />
+    <img class="footer-logo" src="assets/brkt-logo-white-squished.png" alt="BRKT" />
     <p class="bio">Oliver Birkett is a photographer based in London.</p>
     <nav class="social-links">
       <a href="https://instagram.com/_birkettoliver" target="_blank" rel="noopener">Instagram</a>
